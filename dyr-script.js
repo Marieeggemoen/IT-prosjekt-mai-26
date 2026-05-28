@@ -1,14 +1,14 @@
-const lesMerEl = document.querySelector(".lesMer")
+const lesMerBtnEl = document.querySelector(".lesMerBtn")
 const lesMerTekstEl = document.querySelector(".lesMerTekst")
 
-lesMerEl.addEventListener("click", function () {
+lesMerBtnEl.addEventListener("click", function () {
     lesMerTekstEl.classList.toggle("active")
 
     if (lesMerTekstEl.classList.contains("active")) {
-        lesMerEl.innerHTML = "les mindre"
+        lesMerBtnEl.innerHTML = "les mindre"
     }
     else {
-        lesMerEl.innerHTML = "les mer"
+        lesMerBtnEl.innerHTML = "les mer"
     }
 })
 
