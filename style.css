@@ -145,12 +145,10 @@ a.active {
 
 .burger.active {
     display: none;
-    transition: 0.5s;
 }
 
 .close.active {
     display: flex;
-    transition: 0.5s;
 }
 
 .nav-links.active {
