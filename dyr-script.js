@@ -42,10 +42,16 @@ window.addEventListener("scroll", function(){
     }
 })
 
-
 tilToppenEl.addEventListener("click", function(){
     window.scrollTo({
         top: 0,
         behavior: "smooth"
     })
 })
+
+/* const krabbeSectionEl = document.querySelector(".krabbe-section")
+
+tilToppenEl.addEventListener("click", function(){
+    krabbeSectionEl.scrollIntoView({behavior: "smooth"})
+})
+ */

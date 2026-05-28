@@ -20,24 +20,3 @@ document.addEventListener("scroll", function () {
     closeEl.classList.remove("active")
     navLinksEl.classList.remove("active")
 })
-
-/* Hjemmeside */
-
-const pilNedEl = document.querySelector(".pil-ned")
-const sitatSectionEl = document.querySelector(".sitat-section")
-
-if (pilNedEl){
-
-    pilNedEl.addEventListener("click", function(){
-        sitatSectionEl.scrollIntoView({behavior: "smooth"})
-    })
-}
-
-/* Funfacts */
-
-const cardBildeEl = document.querySelector(".card-bilde")
-const cardTextEl = document.querySelector(".card-text")
-
-cardBildeEl.addEventListener("click", function(){
-    cardTextEl.classList.toggle("active")
-})

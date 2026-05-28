@@ -5,23 +5,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Livet under vann</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <nav>
         <div class="container">
-            <div class="logo-container">
-                <i class="fa-solid fa-anchor logo"></i>
-            </div>
+            <a href="index.html">
+                <div class="logo-container">
+                    <i class="fa-solid fa-anchor logo"></i>
+                </div>
+            </a>
             <ul class="nav-links">
-                <a href="index.html">Hjem</a>
+                <a class="active" href="index.html">Hjem</a>
                 <a href="funfacts.html">Fun facts</a>
-                <a class="active" href="livet-u-vann.html">Livet under vann</a>
+                <a href="livet-u-vann.html">Livet under vann</a>
             </ul>
+            <i class="fa-solid fa-x close"></i>
+            <i class="fa-solid fa-bars burger"></i>
         </div>
     </nav>
 
@@ -141,6 +145,7 @@
         </div>
     </footer>
 
+    <script src="script.js"></script>
     <script src="dyr-script.js"></script>
 
 </body>
